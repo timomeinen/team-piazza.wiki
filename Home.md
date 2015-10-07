@@ -1,5 +1,3 @@
-# Note: This project has been moved to [timomeinen/team-piazza on GitHub](https://github.com/timomeinen/team-piazza). #
-
 ## Public life in the Team City ##
 
 Piazza is a build monitor plugin for the [Team City](http://www.jetbrains.com/teamcity/) [continuous integration](http://www.martinfowler.com/articles/continuousIntegration.html) server.  Piazza provides a [high-visibility display](Screenshots) of the current state of the build to alert the team as soon as the build breaks.
