@@ -9,14 +9,14 @@ Builds of feature branches are grouped by branch and are shown in a section belo
 
 See the screenshot to get an idea of how that looks like:
 
-![http://team-piazza.googlecode.com/svn/wiki/piazza_feature_branches.png](http://team-piazza.googlecode.com/svn/wiki/piazza_feature_branches.png)
+![piazza_feature_branches.png](images/piazza_feature_branches.png)
 
 ## Feature Branch Builds in separate page ##
 
 Click on the new link "Team Piazza Feature Branch Builds" in the footer of a TeamCity project to open the page with the feature branch builds.
 
 This will look like this:
-![http://team-piazza.googlecode.com/svn/wiki/screenshot-feature-branch-builds-page.png](http://team-piazza.googlecode.com/svn/wiki/screenshot-feature-branch-builds-page.png)
+![screenshot-feature-branch-builds-page.png](images/screenshot-feature-branch-builds-page.png)
 
 
 # Configuration #
@@ -24,11 +24,8 @@ This will look like this:
 You have to enable this new feature in the "Piazza notifier" tab in the project settings.
 See the screenshots for this:
 
-![http://team-piazza.googlecode.com/svn/wiki/screenshot-edit-project-settings.png](http://team-piazza.googlecode.com/svn/wiki/screenshot-edit-project-settings.png)
+![screenshot-edit-project-settings.png](images/screenshot-edit-project-settings.png)
 
-![http://team-piazza.googlecode.com/svn/wiki/screenshot-edit-project-settings-tab.png](http://team-piazza.googlecode.com/svn/wiki/screenshot-edit-project-settings-tab.png)
-
-
-
+![screenshot-edit-project-settings-tab.png](images/screenshot-edit-project-settings-tab.png)
 
 I'm happy about any comments or suggestions :)
