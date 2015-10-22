@@ -9,11 +9,9 @@ Every user can now configure his portrait on his configuration page under "My Se
 
 Piazza determines who is responsible for a commit by looking at the committers and nicknames within the commit message. You can configure the nicknames of a user under "Version Control Username Settings".
 
-![http://team-piazza.googlecode.com/svn/wiki/piazza_configure_portrait.png](http://team-piazza.googlecode.com/svn/wiki/piazza_configure_portrait.png)
+![](images/piazza_configure_portrait.png)
 
 The xml config is no longer supported.
-
-
 
 
 ## team-piazza prior to version "piazza-201110241711" ##
